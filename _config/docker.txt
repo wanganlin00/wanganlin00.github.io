@@ -1,6 +1,28 @@
 PowerShall 以管理员身份运行
 PS C:\WINDOWS\system32>
 
+
+
+PS C:\Users\WANGANLIN> docker -v
+Docker version 29.1.3, build f52814d
+
+
+# 在挂载目录下创建专属包存放文件夹
+dir.create("/home/rstudio/R_packages", recursive = TRUE)
+
+# 写入启动配置，让R自动优先从这个目录加载/安装包
+writeLines(
+  '.libPaths(c("/home/rstudio/R_packages", .libPaths()))',
+  con = "/home/rstudio/.Rprofile"
+)
+
+
+
+
+
+
+
+
 wsl --install
 wsl.exe --list --online
 wsl.exe --install <Distro>
