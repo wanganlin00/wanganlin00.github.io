@@ -1,0 +1,8 @@
+[submodule "MedicalBioStatistics"]
+	path = MedicalBioStatistics
+	url = https://wanganlin00.github.io/MedicalBioStatistics.git
+[submodule "R for Graphics and Tables"]
+	path = R for Graphics and Tables
+	url = https://wanganlin00.github.io/R4GT
+
+# branch = public_release
